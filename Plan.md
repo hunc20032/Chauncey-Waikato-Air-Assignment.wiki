@@ -1,1 +1,1 @@
-k
+in this assignment i an making a program that makes fake email list of details of your booking of a flight from Waikato to Auckland, Hamilton and Rotorua.
