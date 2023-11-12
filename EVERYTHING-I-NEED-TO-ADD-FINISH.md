@@ -8,4 +8,4 @@
 
 * define and explain how I used "relevant implications"
 
-*in-depth plan (explain structure of code)
+* in-depth plan (explain structure of code)
