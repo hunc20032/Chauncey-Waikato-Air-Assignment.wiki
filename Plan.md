@@ -6,3 +6,4 @@ I am going to ask the user:
 * what class of seat they would like
 * what day they are departing
 * how many people are they flying with
+
