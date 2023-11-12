@@ -1,1 +1,3 @@
-fix number of full seats (with dictionaries)
+* fix number of full seats (with dictionaries)
+
+*
