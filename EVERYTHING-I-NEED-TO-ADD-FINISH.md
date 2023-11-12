@@ -5,3 +5,5 @@
 * explain what each def does
 
 * fill in debug sheet
+
+* define and explain how I used "relevant implications"
