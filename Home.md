@@ -1,5 +1,7 @@
 Welcome to the Waikato-Air-Assignment wiki!
 
+[EVERYTHING I NEED TO ADD/FINISH](https://github.com/hunc20032/Waikato-Air-Assignment/wiki/EVERYTHING-I-NEED-TO-ADD-FINISH)
+
 [Plan](https://github.com/hunc20032/Waikato-Air-Assignment/wiki/Plan)
 
-[EVERYTHING I NEED TO ADD/FINISH](https://github.com/hunc20032/Waikato-Air-Assignment/wiki/EVERYTHING-I-NEED-TO-ADD-FINISH)
+[Reflection](https://github.com/hunc20032/Waikato-Air-Assignment/wiki/Reflection)
