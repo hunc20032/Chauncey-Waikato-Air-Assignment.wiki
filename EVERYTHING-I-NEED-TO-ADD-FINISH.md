@@ -2,7 +2,7 @@
 
 * reflection
 
-* explain what each def does
+* explain what each def does (with comments)
 
 * fill in debug sheet
 
