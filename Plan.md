@@ -1,1 +1,1 @@
-in this assignment i an making a program that makes fake emails about the list of your booking details for a flight from Waikato to Auckland, Hamilton and Rotorua.
+in this assignment I an making a program that makes fake emails about the list of your booking details for a flight from Waikato to Auckland, Hamilton and Rotorua. It is also made to give discounts depending on the bookers needs.
