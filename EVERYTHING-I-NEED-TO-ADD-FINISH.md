@@ -6,6 +6,6 @@
 
 * fill in debug sheet
 
-* define and explain how I used "relevant implications"
+* define and explain how I used some "relevant implications" (usability and functionality)
 
 * in-depth plan (explain structure of code)
