@@ -1,1 +1,3 @@
 Welcome to the Waikato-Air-Assignment wiki!
+
+[Plan](https://github.com/hunc20032/Waikato-Air-Assignment/wiki/Plan)
