@@ -1,6 +1,6 @@
 In this assignment, I am making a program that generates emails about the list of your booking details for a flight from Waikato to Auckland, Hamilton, and Rotorua. It is also made to give discounts depending on the user's needs.
 
-**(Basic plan)**I am going to ask the user:
+**(Basic plan)** I am going to ask the user:
 * what there username is
 * where they are traveling to
 * what class of seat they would like
