@@ -9,4 +9,6 @@ In this assignment, I am making a program that generates emails about the list o
 
 **In-depth plan:**
 
-Function to ask for there user name, then welcome them using there name. Function ask user where they are traveling to.
+Function: ask for there username, then welcome them using there username, return values.
+Function: ask user where they are traveling to and, return values.
+Function: ask user how many people are traveling with them and tell them the number of people already on that flight from a dictionary.
