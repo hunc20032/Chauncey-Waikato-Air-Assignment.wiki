@@ -9,4 +9,4 @@ In this assignment, I am making a program that generates emails about the list o
 
 **In-depth plan:**
 
-Make a function to ask for there user name, then welcome them using there name...
+Function to ask for there user name, then welcome them using there name. Function ask user where they are traveling to.
