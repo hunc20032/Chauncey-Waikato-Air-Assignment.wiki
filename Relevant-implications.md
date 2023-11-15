@@ -4,6 +4,6 @@
 * I could improve my usability by adding color to my text and by clearing or spacing out my text more.
 
 **Functionality**
-* Functionality is the range of operations that a software or system can perform, and the measure of how simply it perform them.
-* how use
-* how better
+* Functionality is the range of operations that a software or system can perform and the measure of how effectively it performs them.
+* I achieved functionality in my code by using functions to call each part of the code, which also helps organize it into sections.
+* I could improve functionality by condensing the number of functions, asking more questions, and/or by making selection easier for each question.
