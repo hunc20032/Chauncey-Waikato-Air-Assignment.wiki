@@ -9,3 +9,5 @@
 * Wednesday: define and explain how I used some "relevant implications" (usability and functionality)
 
 * both: in-depth plan (explain structure of code)
+
+Stay Strong: 2551
