@@ -1,5 +1,3 @@
-* Thursdays: reflection
+* Friday: reflection
 
-* Wednesday: fill in debug sheet
-
-* both: in-depth plan (explain structure of code)
+* Friday: fill in debug sheet
