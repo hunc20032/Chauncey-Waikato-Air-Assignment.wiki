@@ -1,6 +1,6 @@
 Welcome to the Waikato-Air-Assignment wiki!
 
-[EVERYTHING I NEED TO ADD/FINISH](https://github.com/hunc20032/Waikato-Air-Assignment/wiki/EVERYTHING-I-NEED-TO-ADD-FINISH)
+[The Program](https://replit.com/@hunc20032/Waikato-Air-Assignment)
 
 [Plan](https://github.com/hunc20032/Waikato-Air-Assignment/wiki/Plan)
 
