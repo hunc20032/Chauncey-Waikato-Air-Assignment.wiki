@@ -1,7 +1,3 @@
-* Thursdays: fix number of full seats (with dictionaries)
-
-* print another ticket number for each person
-
 * Thursdays: reflection
 
 * explain what each def does (with comments)
